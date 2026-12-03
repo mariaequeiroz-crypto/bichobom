@@ -1,5 +1,5 @@
 body {
-    font-family: 'Nunito', sans-serif;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     background: #ffea93;
     color: #672d06;
     margin: 0;
@@ -7,7 +7,7 @@ body {
 }
 
 .container {
-    background: #672d06;
+    background: #ffe8d8;
     max-width: 700px;
     margin: 40px auto;
     padding: 20px;
